@@ -85,5 +85,19 @@ return [
   { type: 'strike', bg: 'orange', title: 'Seu site não|substitui:', items: ['a sua experiência', 'a sua reputação', 'o seu trabalho'], strikeColor: '#FFF4E2', listTop: 520, body: 'Mas ele faz uma coisa importante: <strong>mostra tudo isso.</strong>', bodyTop: 960 },
   { type: 'cta', bg: 'navy', title: 'Você já|construiu a sua|[reputação.]', size: 100, top: 230, body: 'Agora o seu site precisa <strong>estar à altura dela.</strong>', bodyTop: 640, btnTop: 800, peek: { phones: [MO('google-eixo'), MO('eixo'), MO('eixo-servicos')], top: 1000 } },
 ]},
+{ folder: '15 - 3 sinais (carrossel)', slides: [
+  { type: 'phone', bg: 'orange', title: '3 sinais|de que já|passou da|*hora.*', size: 128, img: MO('lock-hora'), sticker: '⏰ de ter um site', phoneLeft: 590, phoneTop: 640, phoneW: 410, rot: 8 },
+  { type: 'number', bg: 'navy', n: '01', title: 'Só te acham|pelo [Instagram.]', size: 90, body: 'Se a conta cair amanhã, <strong>a sua vitrine some junto.</strong> Um site é um endereço que é só seu.', bodyTop: 700, peek: { phones: [MO('ig-fora')], top: 960 } },
+  { type: 'number', bg: 'light', n: '02', title: 'Te chamam e|[somem.]', size: 96, body: 'Perguntam no WhatsApp e não voltam. Muitas vezes falta <strong>confiança pra fechar</strong>, e um site bem feito mostra que o seu negócio é sério.', bodyTop: 700, peek: { chat: [['Oi! Quanto custa?', '14:02'], ['Oi! Depende do que você precisa, te explico 😊', '14:05', true], ['Ah, vou pensar e te falo', '14:20']], name: 'Cliente novo', top: 960 } },
+  { type: 'number', bg: 'orange', n: '03', title: 'Responde tudo|[na mão.]', size: 92, body: 'Valor, horário, endereço… <strong>o site responde antes</strong> e você só fecha negócio.', bodyTop: 700, peek: { chat: [['Qual o valor?', '09:01'], ['Atende sábado?', '09:14'], ['Onde fica?', '10:32'], ['Qual o valor?', '11:05']], name: 'Mensagens', top: 960 } },
+  { type: 'cta', bg: 'navy', title: 'Se identificou|com [algum?]', size: 104, top: 240, body: 'É hora de dar o próximo passo. Manda <strong>SITE</strong> no direct.', bodyTop: 640, btnTop: 820, peek: { chat: [['Oi! Me identifiquei com o post 😅', '18:40'], ['Bora resolver isso! Me conta do seu negócio?', '18:41', true]], name: 'OctoMaker', top: 1020, rot: 4 } },
+]},
+{ folder: '16 - Posicionamento (carrossel)', slides: [
+  { type: 'photoCard', bg: 'navy', photo: 'photo-1781888698628-4ad7bd799185', title: 'Como um site|*transforma*|o seu|[posicionamento.]', size: 54, top: 860, cardW: 650, img: MO('clara'), phoneLeft: 730, phoneTop: 600, phoneW: 330, rot: 8 },
+  { type: 'bubbles', bg: 'light', title: 'Ter um site faz|o cliente [pensar:]', size: 84, items: ['“Posso confiar.”', '“Essa pessoa é séria.”', '“Ela sabe o que faz.”'], listTop: 560, gap: 200, img: MO('clara'), phoneTop: 560, note: 'A percepção muda <strong>antes mesmo</strong> de ele falar com você.', noteTop: 1190 },
+  { type: 'list', bg: 'orange', title: 'Seu site pode|[mostrar:]', size: 100, check: true, items: ['Serviços', 'Projetos', 'Depoimentos', 'Experiência'], listTop: 540, img: MO('clara-proj'), phoneTop: 500, body: 'O cliente <strong>decide antes</strong><br>de falar com você.', bodyTop: 1180 },
+  { type: 'pills', bg: 'navy', a: 'Você pode continuar|dependendo só das|redes sociais…', b: '…ou ter um|site que|[trabalha por você.]' },
+  { type: 'cta', bg: 'orange', title: 'Se você não|decidir hoje…', size: 110, top: 220, body: '…vai continuar <strong>no mesmo lugar amanhã.</strong>', bodyTop: 500, btnTop: 700, peek: { phones: [MO('clara'), MO('clara-proj')], top: 920 } },
+]},
 ];
 })()
