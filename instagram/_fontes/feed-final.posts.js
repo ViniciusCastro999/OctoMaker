@@ -16,12 +16,12 @@ return [
   { type: 'cta', bg: 'navy', title: 'O começo|é [hoje.]', size: 130, top: 280, body: 'Me manda <strong>SITE</strong> no direct que eu te explico como funciona.', bodyTop: 640, btnTop: 840, peek: { phones: [MO('hamburgueria'), MO('cafe'), MO('coloreouros')], top: 1040 } },
 ]},
 { folder: '03 - Feitos por encomenda (carrossel)', slides: [
-  { type: 'wall', bg: 'navy', title: 'Feitos por|[encomenda.]', body: 'Nenhum site igual ao outro.', sticker: 'Clientes reais ↓',
-    sites: [[TH('findbiz'), 'findbiz.com.br'], [TH('savioreisneuro'), 'savioreisneuro.com.br'], [TH('nutriligiarezende'), 'nutriligiarezende.com.br'], [TH('coloreouros'), 'coloreouros.com.br'], [TH('hamburgueria'), 'brasa'], [TH('odontologia'), 'lumi'], [TH('academia'), 'pulso'], [TH('advocacia'), 'pradoemartins'], [TH('imobiliaria'), 'horizonte'], [TH('cafeteria'), 'grao'], [TH('findbiz'), 'findbiz.com.br'], [TH('savioreisneuro'), 'savioreisneuro.com.br']] },
-  { type: 'photoNote', bg: 'light', title: 'Um site que|leva o paciente|pra [consulta.]', size: 80, img: TH('savioreisneuro'), tag: 'Dr. Sávio Reis · Neurocirurgião' },
-  { type: 'phone', bg: 'navy', title: 'Nutrição com|a cara da|[Lígia.]', size: 104, img: MO('ligia'), sticker: 'Lígia Rezende · Nutricionista', stickerLeft: 70, phoneLeft: 560, phoneTop: 560, phoneW: 420, rot: 8 },
-  { type: 'photoTable', bg: 'light', title: 'E até|[sistemas,]|como a FindBiz.', img: TH('findbiz'), size: 80 },
-  { type: 'cta', bg: 'light', title: 'O próximo|pode ser|o [seu.]', size: 116, top: 250, body: 'Me conta do seu negócio. <strong>A primeira conversa é sem compromisso.</strong>', bodyTop: 660, btnTop: 860, peek: { phones: [MO('savio'), MO('ligia'), MO('coloreouros')], top: 1050 } },
+  { type: 'cine', photo: 'photo-1472417583565-62e7bdeda490', arc: 0, swipe: true, bottom: 200, html: '<h2>Sites feitos|[sob medida] pro|seu negócio.</h2><p>Como um terno de alfaiate: cada projeto do nosso time começa do zero e é ajustado ao seu jeito de atender.</p>' },
+  { type: 'glassList', arc: 1, top: 290, title: 'Antes de desenhar,|a gente *pergunta:*', items: ['O que você faz e como atende', 'Quem é o seu cliente', 'Como ele costuma chegar até você', 'O que ele precisa ver pra confiar'] },
+  { type: 'site', arc: 2, kicker: 'Lígia Rezende, nutricionista', title: 'Tons suaves e|*as fotos dela.*', body: 'O agendamento fica sempre à vista, pra quem chega decidido a marcar a consulta.', browser: TH('nutriligiarezende'), url: 'nutriligiarezende.com.br', img: MO('ligia') },
+  { type: 'site', arc: 3, kicker: 'Dr. Sávio Reis, neurocirurgião', title: 'Direto ao ponto,|*como uma consulta.*', body: 'O site responde logo de cara a dúvida de quem tem dor na coluna e mostra as avaliações dos pacientes.', browser: TH('savioreisneuro'), url: 'savioreisneuro.com.br', img: MO('savio') },
+  { type: 'site', arc: 4, kicker: 'FindBiz, plataforma de dados', title: 'Uma plataforma|*explicada rápido.*', body: 'O topo diz o que a FindBiz faz e leva direto pro teste.', browser: TH('findbiz'), url: 'findbiz.com.br', bLeft: 130, bTop: 690, bW: 1040 },
+  { type: 'glassList', arc: 5, photo: 'photo-1472417583565-62e7bdeda490', top: 360, title: 'Como seria|o site do seu|[negócio?]', body: 'Manda <b>SITE</b> no direct e conta o que você faz. A gente desenha a partir disso.', btn: 'Quero meu site' },
 ]},
 { folder: '04 - Como eu faco o seu site (carrossel)', slides: [
   { type: 'text', bg: 'orange', title: 'Site|bonito não|[basta.]', size: 124, top: 220, body: 'É o processo que faz ele <strong>funcionar de verdade.</strong> As 6 etapas de como a gente monta um site do zero →', bodyTop: 680, peek: { mock: 'ui', url: 'terraviva.com.br', top: 960, tag: 'salva 📌' } },
@@ -48,10 +48,11 @@ return [
   { type: 'cta', bg: 'orange', title: 'Seu WhatsApp|é pra *fechar|negócio.*', size: 100, top: 240, body: 'Eu monto o site com tudo o que o seu cliente pergunta. <strong>Você só manda o link.</strong>', bodyTop: 660, btnTop: 870, peek: { phones: [MO('cafe'), MO('ligia'), MO('odonto')], top: 1060 } },
 ]},
 { folder: '07 - Site e caro (carrossel)', slides: [
-  { type: 'text', bg: 'navy', title: 'Site é|[caro?]', size: 190, top: 230, body: 'Depende do que você <strong>compara.</strong> Arrasta →', bodyTop: 680, peek: { browser: TH('hamburgueria'), url: 'brasa.com.br', top: 860, tag: 'no ar 24h' } },
-  { type: 'list', bg: 'light', title: 'Onde o seu|dinheiro fica|[trabalhando?]', size: 84, items: ['Panfleto::vai pro lixo em dois minutos', 'Anúncio::para quando o dinheiro acaba', '!Site::fica no ar todo dia, 24 horas'], listTop: 600, body: 'Só um deles continua trabalhando <strong>enquanto você dorme.</strong>', bodyTop: 1130 },
-  { type: 'list', bg: 'orange', title: 'Faz essa|conta *comigo:*', items: ['1 cliente novo vale::R$ 300 (exemplo)', 'O site traz por mês::2 clientes', '!Em um ano::R$ 7.200'], listTop: 520, body: 'Números de exemplo. <strong>Troca pelos seus.</strong>', bodyTop: 1160 },
-  { type: 'cta', bg: 'navy', title: 'Caro é o|cliente que|[não te achou.]', size: 96, top: 250, body: 'Me pede um orçamento <strong>sem compromisso.</strong>', bodyTop: 680, btnTop: 840, btn: 'Pedir orçamento', peek: { phones: [MO('coloreouros'), MO('savio'), MO('imobiliaria')], top: 1050 } },
+  { type: 'lapCover', photo: 'photo-1779444480588-77001f36871b', quad: '20,400 752,378 826,852 62,930', screen: '<h1>Site é|[caro?]</h1><span>Depende do que você compara.</span>', body: 'Arrasta pro lado e faz a conta com a gente.' },
+  { type: 'edit', bg: 'light', photo: 'photo-1508161773455-3ada8ed2bbec', top: 430, title: 'Panfleto, anúncio|e impulsionamento|funcionam enquanto|[você paga.]', body: 'No dia em que o pagamento para, eles param junto.' },
+  { type: 'cine', photo: 'photo-1590501949668-2442efd4d3d7', filter: 'brightness(2.1) contrast(1.15) url(#duo)', pos: '60% 60%', top: 230, shade: 'linear-gradient(180deg,rgba(4,20,30,.92) 0%,rgba(4,20,30,.55) 38%,rgba(4,20,30,0) 62%)', html: '<h2 style="font-size:70px">Enquanto isso,|o cliente pesquisa|*às onze da noite.*</h2><p>E encontra o seu site no ar, com serviços, preços e WhatsApp à vista.</p>' },
+  { type: 'lineBox', top: 220, lineTop: 480, lineH: 150, lead: 'Depois que o site sobe, ele <b>continua no ar.</b> E o nosso time segue cuidando das atualizações quando você precisa.', small: 'O resultado é um site que', title: 'trabalha|[muito depois]|do dia em que|foi pago.' },
+  { type: 'cine', bg: 'light', ink: true, filter: 'brightness(1.75) contrast(.9) url(#duo)', shade: 'rgba(255,244,226,.35)', photo: 'photo-1521811628991-7a3ea581f7d1', top: 330, html: '<p style="margin:0 0 30px">Quer saber quanto custa o seu?</p><h2 style="font-size:116px">Manda|[SITE] no|direct.</h2><p>A gente te passa um orçamento sem compromisso.</p>' },
 ]},
 { folder: '08 - Checklist (post)', slides: [
   { type: 'list', bg: 'navy', title: 'Seu primeiro|site precisa|[ter isso:]', size: 86, top: 180, check: true, items: ['Botão de WhatsApp', 'Funciona bem no celular', 'Seus serviços explicados', 'Fotos do seu trabalho', 'Endereço e horários'], listTop: 490, body: 'Salva pra quando <strong>for fazer o seu.</strong>', bodyTop: 1240 },
@@ -60,8 +61,7 @@ return [
   { type: 'versus', bg: 'navy', title: 'Lista de links|ou [site próprio?]', size: 88, left: MO('linklist'), right: MO('chales'), leftTag: 'Lista de links', rightTag: 'Site próprio ✓' },
 ]},
 { folder: '10 - WhatsApp com mensagem pronta (post)', slides: [
-  { type: 'phone', bg: 'navy', title: 'Cada botão|já manda a|*mensagem*|[pronta.]', size: 90, phoneLeft: 580, phoneTop: 620, phoneW: 400, rot: 8,
-    html: CHAT('Sua empresa', [['Olá! Vi o seu site e quero agendar um horário.', '09:41', true]], 'Olá! Vi o seu site…'), sticker: 'O cliente só aperta enviar', stickerLeft: 70 },
+  { type: 'waZoom', bg: 'light', title: 'Um toque e a|mensagem já|está [pronta.]', size: 86, btn: 'Agendar pelo WhatsApp', btnTop: 520, btnSize: 50, btnLeft: 90, curLeft: 890, msg: 'Olá! Vi o seu site e quero agendar um horário.', inTop: 860, tip: 'Nos sites que a gente faz, o cliente só aperta enviar.' },
 ]},
 { folder: '11 - Capas dos destaques', hl: [
   ['1 - Sobre', SYMI, '#FF6D04'],

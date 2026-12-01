@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <title>OctoMaker · posts</title>
 <!-- Fotos: Unsplash (licença gratuita), carregadas de images.unsplash.com. Telas: sites reais de clientes e modelos da OctoMaker. -->
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Manrope:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
 <style>
   :root { --ink: #04141E; --ink2: #0B2230; --ink3: #153244; --paper: #FFF4E2; --turq: #64DBE8; --teal-d: #0A7F8C; --coral: #FF6D04; --mute-d: #9FB4BF; --mute: #4E6573;
     --display: "Unbounded", system-ui, sans-serif; --body: "Manrope", system-ui, sans-serif; }
@@ -125,11 +125,23 @@
   .octo .pill.hot rect { fill: var(--coral); stroke: var(--coral); } .octo .pill.hot text { fill: var(--ink); }
   .octo .pill.off rect { fill: #0B2230; stroke: rgba(159,180,191,.4); } .octo .pill.off text { fill: #9FB4BF; text-decoration: line-through; text-decoration-color: #FF6D04; text-decoration-thickness: 4px; }
   .glass { position: absolute; z-index: 6; padding: 52px 56px; border-radius: 48px; background: rgba(4,20,30,.42); border: 2px solid rgba(255,244,226,.35); backdrop-filter: blur(22px) saturate(1.2); -webkit-backdrop-filter: blur(22px) saturate(1.2); box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); color: var(--paper); }
-  .glass .t { position: static; } .glass .t em { color: var(--turq); } .glass small { display: block; margin-bottom: 26px; font: 800 26px var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--turq); }
+  .glass p { margin-top: 26px; font: 600 34px/1.4 var(--body); color: rgba(255,244,226,.82); } .glass p strong { color: var(--paper); }
+  .glass .gbtn { position: relative; margin-top: 34px; background: var(--coral); color: var(--ink); font-size: 34px; } .glass .gbtn span { background: var(--ink); color: var(--paper); width: 76px; height: 76px; }
+  .glass .t { position: static; white-space: nowrap; } .glass p { max-width: 600px; } .glass .t em { color: var(--turq); } .glass small { display: block; margin-bottom: 26px; font: 800 26px var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--turq); }
   .pill { position: absolute; z-index: 5; width: 330px; height: 138px; border-radius: 999px; overflow: hidden; display: flex; }
   .pill i { flex: 1; } .pill::after { content: ""; position: absolute; left: 34px; right: 34px; top: 18px; height: 30px; border-radius: 99px; background: rgba(255,255,255,.35); }
   .pcap { position: absolute; z-index: 6; width: 420px; text-align: center; font: 700 44px/1.3 var(--body); }
   .pcap strong { color: var(--turq); }
+  .rcpt { position: absolute; z-index: 5; left: 170px; top: 560px; width: 740px; padding: 56px 60px 70px; background: #FFFDF7; color: #1d1d1d; transform: rotate(-4deg); box-shadow: 0 50px 90px -30px rgba(4,20,30,.55); font: 600 33px/1.5 'Courier New', monospace; }
+  .rcpt::after { content: ""; position: absolute; left: 0; right: 0; bottom: -22px; height: 24px; background: linear-gradient(-45deg, transparent 16px, #FFFDF7 0) 0 0/32px 24px, linear-gradient(45deg, transparent 16px, #FFFDF7 0) 0 0/32px 24px; }
+  .rcpt h6 { font: 700 30px 'Courier New', monospace; text-align: center; letter-spacing: .08em; margin-bottom: 30px; }
+  .rcpt div { display: flex; justify-content: space-between; gap: 20px; } .rcpt div span:last-child { color: #8a8a8a; }
+  .rcpt hr { border: 0; border-top: 3px dashed #c9c4b8; margin: 26px 0; }
+  .rcpt .ok { font-weight: 800; font-size: 38px; } .rcpt .ok span:last-child { color: #0A7F8C; }
+  .wabtn { position: absolute; z-index: 5; display: flex; align-items: center; gap: 30px; padding: 44px 64px; border-radius: 999px; background: #25D366; color: #fff; font: 800 58px var(--body); white-space: nowrap; box-shadow: 0 40px 80px -30px rgba(37,211,102,.8); }
+  .wabtn svg { width: 74px; height: 74px; }
+  .wain { position: absolute; z-index: 5; display: flex; align-items: center; gap: 24px; padding: 36px 36px 36px 50px; border-radius: 60px; background: #fff; color: #111; font: 500 44px/1.3 -apple-system, Helvetica, Arial, sans-serif; box-shadow: 0 40px 80px -30px rgba(4,20,30,.4); }
+  .wain b { flex: none; width: 104px; height: 104px; border-radius: 50%; background: #25D366; display: grid; place-items: center; color: #fff; font-size: 46px; }
   .fade { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
   .list { position: absolute; z-index: 6; left: 70px; right: 70px; display: flex; flex-direction: column; gap: 22px; }
   .list .it { display: flex; align-items: center; gap: 30px; padding: 30px 34px; border-radius: 28px; background: var(--card); }
@@ -153,9 +165,58 @@
   section.hl { width: 1080px; height: 1920px; background: var(--ink); display: grid; place-items: center; }
   section.hl .ring { width: 640px; height: 640px; border-radius: 50%; display: grid; place-items: center; }
   section.hl .ring svg { width: 300px; height: 300px; }
+
+  /* editorial / cinema (identidade OctoMaker: Unbounded + Manrope, navy/turquesa/laranja/creme) */
+  .photo.gray { filter: contrast(1.05) url(#duo); }
+  .photo.blur { filter: blur(18px) url(#duo); transform: scale(1.1); }
+  .tint { display: none; }
+  
+  .shade { position: absolute; inset: 0; z-index: 2; }
+  .arc { position: absolute; top: 0; z-index: 3; pointer-events: none; }
+  .lt, .gpanel, .sitecap, .ebox, .lbbox, .lscr2 { --acc: var(--turq); }
+  .lt.ink, .ebox { --acc: var(--teal-d); }
+  .lt em, .gpanel em, .sitecap em, .ebox em, .lbbox em, .lscr2 em { font-style: normal; position: relative; white-space: nowrap; color: var(--acc); }
+  .lt em svg, .gpanel em svg, .sitecap em svg, .ebox em svg, .lbbox em svg, .lscr2 em svg { position: absolute; left: 0; bottom: -.16em; width: 100%; height: .2em; overflow: visible; }
+  .lt { position: absolute; z-index: 6; color: var(--paper); }
+  .lt h2 { font: 800 80px/1.02 var(--display); letter-spacing: -.05em; word-spacing: .1em; }
+  .lt p { margin-top: 36px; font: 600 38px/1.42 var(--body); color: var(--mute-d); } .lt p b { font-weight: 800; color: var(--paper); }
+  .lt.ink { color: var(--ink); } .lt.ink p { color: var(--mute); } .lt.ink p b { color: var(--ink); }
+  .swipe { position: absolute; z-index: 7; right: 70px; bottom: 90px; display: flex; align-items: center; gap: 18px; font: 700 28px var(--body); color: var(--turq); }
+  .swipe::after { content: ""; width: 120px; height: 3px; border-radius: 3px; background: var(--coral); }
+  .gpanel { position: absolute; z-index: 6; left: 80px; right: 80px; padding: 80px 72px; border-radius: 56px; background: rgba(4,20,30,.45); border: 2px solid rgba(100,219,232,.35); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); color: var(--paper); box-shadow: 0 50px 100px -40px rgba(0,0,0,.7); }
+  .gpanel h3 { font: 800 60px/1.04 var(--display); letter-spacing: -.05em; word-spacing: .1em; }
+  .gpanel ul { list-style: none; margin-top: 56px; display: grid; gap: 34px; }
+  .gpanel li { display: flex; align-items: flex-start; gap: 26px; font: 700 40px/1.3 var(--body); color: var(--paper); }
+  .gpanel li svg { flex: none; width: 52px; height: 52px; }
+  .gpanel p { margin-top: 40px; font: 600 38px/1.42 var(--body); color: var(--mute-d); } .gpanel p b { color: var(--paper); font-weight: 800; }
+  .gpanel .btn { position: relative; margin-top: 52px; }
+  .sitecap { position: absolute; z-index: 6; left: 70px; right: 70px; color: var(--paper); }
+  .sitecap small { display: inline-block; margin-bottom: 30px; padding: 14px 28px; border-radius: 999px; background: var(--coral); color: var(--ink); font: 800 30px var(--body); }
+  .sitecap h2 { font: 800 64px/1.02 var(--display); letter-spacing: -.05em; word-spacing: .1em; }
+  .sitecap p { margin-top: 30px; max-width: 900px; font: 600 36px/1.42 var(--body); color: var(--mute-d); }
+  .estrip { position: absolute; z-index: 1; left: 70px; top: 230px; width: 470px; height: 900px; background-size: cover; background-position: center; filter: url(#duo); }
+  .ebox { position: absolute; z-index: 3; left: 290px; right: 70px; padding: 60px 60px; border-radius: 40px; background: var(--paper); border: 3px solid var(--ink); color: var(--ink); box-shadow: 18px 18px 0 var(--coral); }
+  .ebox h3 { font: 800 44px/1.06 var(--display); letter-spacing: -.05em; word-spacing: .1em; }
+  .ebox p { margin-top: 34px; font: 600 36px/1.42 var(--body); color: var(--mute); } .ebox p b { color: var(--ink); font-weight: 800; }
+  .lbtop { position: absolute; z-index: 3; left: 110px; right: 110px; font: 600 42px/1.45 var(--body); color: var(--mute-d); } .lbtop b { color: var(--paper); font-weight: 800; }
+  .lbline { position: absolute; z-index: 3; left: 538px; width: 4px; border-radius: 4px; background: linear-gradient(var(--coral), rgba(255,109,4,.15)); }
+  .lbbox { position: absolute; z-index: 3; left: 90px; right: 90px; padding: 76px 64px; border-radius: 48px; border: 2px solid rgba(100,219,232,.45); background: rgba(100,219,232,.06); text-align: center; color: var(--paper); }
+  .lbbox p { font: 600 36px/1.4 var(--body); color: var(--mute-d); margin-bottom: 30px; }
+  .lbbox h3 { font: 800 70px/1.06 var(--display); letter-spacing: -.05em; word-spacing: .1em; }
+  .lscr2 { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 0 90px; background: radial-gradient(120% 70% at 50% 0%, #0D3442 0%, #062433 38%, #04141E 75%); color: var(--paper); }
+  .lscr2 h1 { font: 800 180px/.95 var(--display); letter-spacing: -.06em; }
+  .lscr2 span { margin-top: 44px; font: 700 50px var(--body); color: var(--mute-d); }
+  .wacard { position: absolute; z-index: 5; left: 70px; right: 70px; border-radius: 44px; overflow: hidden; background: #EFE7DD; box-shadow: 0 50px 90px -34px rgba(4,20,30,.45); }
+  .wacard .hd { display: flex; align-items: center; gap: 24px; padding: 28px 36px; background: #075E54; color: #fff; font: 600 36px -apple-system, Helvetica, Arial, sans-serif; }
+  .wacard .hd i { width: 76px; height: 76px; border-radius: 50%; background: var(--turq) center/60% no-repeat; display: grid; place-items: center; }
+  .wacard .hd small { display: block; font-size: 26px; font-weight: 400; opacity: .8; margin-top: 4px; }
+  .wacard .bd { padding: 40px 30px 30px; background-image: radial-gradient(rgba(7,94,84,.08) 2px, transparent 2px); background-size: 34px 34px; }
+  .wacard .tip { display: inline-block; margin: 0 0 26px 16px; padding: 12px 22px; border-radius: 14px; background: #FFF6C9; font: 500 26px -apple-system, Helvetica, Arial, sans-serif; color: #5b5140; }
+  .wacard .wain { position: relative; left: auto; right: auto; top: auto; box-shadow: 0 8px 20px -10px rgba(0,0,0,.25); }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues="0.016 0.06 0.2 1"/><feFuncG type="table" tableValues="0.078 0.16 0.33 0.957"/><feFuncB type="table" tableValues="0.118 0.22 0.4 0.886"/></feComponentTransfer></filter></svg>
 <div id="feed"></div>
 <script>
 /*OCTOFN*/
@@ -188,17 +249,64 @@ const fmt = (s, line = 'var(--line)') => s.replace(/\[([^\]]+)\]/g, (_, w) => `<
 const ARROW = `<svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const STRIKE = `<svg viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M2 18C60 8 120 24 180 12S270 8 298 14" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;
 
+const CHK = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="none" stroke="#64DBE8" stroke-width="1.6"/><path d="M7.5 12.4l3 3 6-6.4" fill="none" stroke="#64DBE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+// linha contínua que atravessa os slides do carrossel (i = posição do slide)
+const ARC = i => `<svg class="arc" style="left:${-i * 1080}px" width="6480" height="1350" viewBox="0 0 6480 1350"><path d="M-60 760 C 400 700, 800 520, 1300 520 S 2000 700, 2400 650 S 3200 610, 3600 660 S 4400 700, 4800 650 S 5600 500, 6540 600" fill="none" stroke="rgba(100,219,232,.55)" stroke-width="5" stroke-linecap="round"/></svg>`;
+
 const T = {
+  // capa: foto em tons de azul + texto na tela do notebook
+  lapCover: s => `<div class="photo gray" style="filter:brightness(1.9) contrast(1.05) url(#duo);background-image:url(${UN(s.photo)})"></div><div class="tint"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,20,30,0) 70%,rgba(4,20,30,.85) 100%)"></div>
+    <div class="scr" data-quad="${s.quad}" style="left:0;top:0;width:1000px;height:640px;transform-origin:0 0;z-index:4"><div class="lscr2">${fmt(s.screen)}</div></div>
+    <div class="lt" style="left:70px;right:70px;bottom:110px"><p style="margin:0;font-size:40px;color:var(--paper)">${s.body}</p></div>`,
+  // foto de cinema + texto leve/negrito
+  cine: s => `<div class="photo ${s.color ? '' : 'gray'}" style="${s.filter ? `filter:${s.filter};` : ''}background-image:url(${UN(s.photo)});background-position:${s.pos || 'center'}"></div>${s.tint === false ? '' : `<div class="tint ${s.tint === 'warm' ? 'warm' : ''}"></div>`}
+    <div class="shade" style="background:${s.shade || 'linear-gradient(180deg,rgba(4,20,30,.6) 0%,rgba(4,20,30,0) 28%,rgba(4,20,30,0) 45%,rgba(4,20,30,.94) 82%)'}"></div>${s.arc != null ? ARC(s.arc) : ''}
+    <div class="lt ${s.ink ? 'ink' : ''}" style="left:70px;right:${s.right || 70}px;${s.top != null ? `top:${s.top}px` : `bottom:${s.bottom || 180}px`}">${fmt(s.html)}</div>${s.swipe ? '<span class="swipe">Arrasta pro lado</span>' : ''}`,
+  // painel de vidro
+  glassList: s => `${s.photo ? `<div class="photo blur" style="background-image:url(${UN(s.photo)})"></div><div class="tint"></div><div class="shade" style="background:rgba(4,20,30,.45)"></div>` : ''}${s.arc != null ? ARC(s.arc) : ''}
+    <div class="gpanel" style="top:${s.top || 300}px"><h3>${fmt(s.title)}</h3>${s.items ? `<ul>${s.items.map(i => `<li>${CHK}<span>${i}</span></li>`).join('')}</ul>` : ''}${s.body ? `<p>${s.body}</p>` : ''}${s.btn ? `<span class="btn">${s.btn}<span>${ARROW}</span></span>` : ''}</div>`,
+  // exemplo de site: legenda em cima, navegador + celular
+  site: s => `${ARC(s.arc)}<div class="sitecap" style="top:${s.top || 210}px"><small>${s.kicker}</small><h2>${fmt(s.title)}</h2><p>${s.body}</p></div>
+    <div class="browser" style="left:${s.bLeft ?? 250}px;top:${s.bTop || 720}px;width:${s.bW || 1000}px;height:${(s.bW || 1000) * .64}px;z-index:4"><div class="bar"><i></i><i></i><i></i><span>${s.url}</span></div><img src="${s.browser}" alt=""></div>
+    ${s.img ? `<div class="phone" style="left:${s.phoneLeft ?? 70}px;top:${s.phoneTop || 790}px;width:300px;height:615px;z-index:5"><img src="${s.img}" alt=""></div>` : ''}`,
+  // editorial claro: faixa de foto + caixa com serifa
+  edit: s => `<div class="estrip" style="background-image:url(${UN(s.photo)})"></div><div class="ebox" style="top:${s.top || 420}px"><h3>${fmt(s.title)}</h3>${s.body ? `<p>${s.body}</p>` : ''}</div>`,
+  // texto em cima, linha, caixa com serifa
+  lineBox: s => `<p class="lbtop" style="top:${s.top || 250}px">${s.lead}</p><i class="lbline" style="top:${s.lineTop || 600}px;height:${s.lineH || 230}px"></i><div class="lbbox" style="top:${(s.lineTop || 600) + (s.lineH || 230)}px">${s.small ? `<p>${s.small}</p>` : ''}<h3>${fmt(s.title)}</h3></div>`,
   // capa laranja com celular
   phone: s => `<div class="t" style="left:70px;top:190px;font-size:${s.size || 142}px;line-height:.96">${fmt(s.title)}</div>
     <div class="phone" style="left:${s.phoneLeft || 660}px;top:${s.phoneTop || 900}px;width:${s.phoneW || 380}px;height:${(s.phoneW || 380) * 2.05}px;transform:rotate(${s.rot ?? 10}deg)">${s.html ? `<div style="width:100%;height:100%;border-radius:42px;overflow:hidden">${s.html}</div>` : `<img src="${s.img}" alt="">`}</div>
-    ${s.sticker ? `<span class="sticker" style="left:${s.stickerLeft || 90}px;top:1150px;background:${s.bg === 'orange' ? 'var(--ink)' : 'var(--coral)'};color:${s.bg === 'orange' ? 'var(--paper)' : 'var(--ink)'};transform:rotate(-5deg)">${s.sticker}</span>` : ''}`,
+    ${s.sticker ? `<span class="sticker" style="left:${s.stickerLeft || 90}px;top:${s.stickerTop || 1150}px;background:${s.bg === 'orange' ? 'var(--ink)' : 'var(--coral)'};color:${s.bg === 'orange' ? 'var(--paper)' : 'var(--ink)'};transform:rotate(-5deg)">${s.sticker}</span>` : ''}`,
   // foto de profissional + cartão de vidro + celular
-  photoCard: s => `<div class="photo" style="background-image:url(${UN(s.photo)});background-position:${s.pos || 'center'}"></div>
-    <div class="fade" style="background:linear-gradient(180deg,rgba(4,20,30,.5) 0%,rgba(4,20,30,0) 20%,rgba(4,20,30,0) 45%,rgba(4,20,30,.75) 100%)"></div>
-    <div class="glass" style="left:60px;top:${s.top || 780}px;width:${s.cardW || 640}px">${s.kicker ? `<small>${s.kicker}</small>` : ''}<div class="t" style="font-size:${s.size || 76}px">${fmt(s.title)}</div></div>
-    ${s.img ? `<div class="phone" style="left:${s.phoneLeft || 690}px;top:${s.phoneTop || 700}px;width:${s.phoneW || 330}px;height:${(s.phoneW || 330) * 2.05}px;transform:rotate(${s.rot ?? 8}deg);z-index:7"><img src="${s.img}" alt=""></div>` : ''}
-    ${s.sticker ? `<span class="sticker" style="right:50px;top:${s.stickerTop || 620}px;background:var(--coral);color:var(--ink);transform:rotate(5deg)">${s.sticker}</span>` : ''}`,
+  photoCard: s => { const up = (s.top || 780) < 600; return `<div class="photo" style="background-image:url(${UN(s.photo)});background-position:${s.pos || 'center'}"></div>
+    <div class="fade" style="background:${up ? 'linear-gradient(180deg,rgba(4,20,30,.7) 0%,rgba(4,20,30,.15) 45%,rgba(4,20,30,0) 70%,rgba(4,20,30,.35) 100%)' : 'linear-gradient(180deg,rgba(4,20,30,.5) 0%,rgba(4,20,30,0) 20%,rgba(4,20,30,0) 45%,rgba(4,20,30,.75) 100%)'}"></div>
+    <div class="glass" style="left:${s.cardLeft ?? 60}px;top:${s.top || 780}px">${s.kicker ? `<small>${s.kicker}</small>` : ''}<div class="t" style="font-size:${s.size || 76}px">${fmt(s.title)}</div>${s.body ? `<p>${s.body}</p>` : ''}${s.btn ? `<span class="btn gbtn">${s.btn}<span>${ARROW}</span></span>` : ''}</div>
+    ${s.img || s.html ? `<div class="phone" style="left:${s.phoneLeft ?? 690}px;top:${s.phoneTop || 700}px;width:${s.phoneW || 330}px;height:${(s.phoneW || 330) * 2.05}px;transform:rotate(${s.rot ?? 8}deg);z-index:7">${s.html ? `<div style="width:100%;height:100%;border-radius:42px;overflow:hidden">${s.html}</div>` : `<img src="${s.img}" alt="">`}</div>` : ''}
+    ${s.browser ? `<div class="browser" style="left:${s.bLeft ?? 380}px;top:${s.bTop || 700}px;width:${s.bW || 760}px;height:${(s.bW || 760) * .66}px;transform:rotate(${s.rot ?? -4}deg);z-index:7"><div class="bar"><i></i><i></i><i></i><span>${s.url}</span></div><img src="${s.browser}" alt=""></div>` : ''}
+    ${s.sticker ? `<span class="sticker" style="${s.stickerLeft != null ? `left:${s.stickerLeft}px` : 'right:50px'};top:${s.stickerTop || 620}px;background:var(--coral);color:var(--ink);transform:rotate(${s.stickerRot ?? 5}deg)">${s.sticker}</span>` : ''}`; },
+  // capa com cupom fiscal
+  receipt: s => `<div class="t" style="left:70px;right:70px;top:${s.top || 200}px;font-size:${s.size || 150}px">${fmt(s.title)}</div>
+    <div class="rcpt" style="top:${s.rTop || 560}px"><h6>${s.head}</h6>${s.rows.map(r => r === '-' ? '<hr>' : `<div${r[2] ? ' class="ok"' : ''}><span>${r[0]}</span><span>${r[1]}</span></div>`).join('')}</div>
+    ${s.sticker ? `<span class="sticker" style="right:60px;top:${s.stickerTop || 1180}px;background:var(--ink);color:var(--paper);transform:rotate(-5deg);z-index:8">${s.sticker}</span>` : ''}`,
+  // capa com fita métrica sobre o celular
+  tape: s => `<div class="t" style="left:70px;right:70px;top:${s.top || 200}px;font-size:${s.size || 110}px">${fmt(s.title)}</div>
+    <div class="phone" style="left:${s.phoneLeft || 560}px;top:${s.phoneTop || 640}px;width:400px;height:820px;transform:rotate(${s.rot ?? 8}deg)"><img src="${s.img}" alt=""></div>
+    <svg viewBox="0 0 1600 110" style="position:absolute;z-index:6;left:-200px;top:${s.tapeTop || 900}px;width:1600px;height:110px;transform:rotate(-14deg);filter:drop-shadow(0 24px 30px rgba(4,20,30,.45))"><rect width="1600" height="110" rx="6" fill="#F7C531"/>${Array.from({ length: 80 }, (_, i) => `<line x1="${i * 20}" y1="0" x2="${i * 20}" y2="${i % 5 ? 22 : 44}" stroke="#04141E" stroke-width="3"/>${i % 5 ? '' : `<text x="${i * 20 + 6}" y="80" font-family="Manrope" font-weight="800" font-size="28" fill="#04141E">${i / 5}</text>`}`).join('')}</svg>`,
+  // botão do site gigante + mensagem pronta
+  waZoom: s => `<div class="t" style="left:70px;right:70px;top:${s.top || 200}px;font-size:${s.size || 100}px">${fmt(s.title)}</div>
+    <span class="wabtn" style="font-size:${s.btnSize || 58}px;left:${s.btnLeft ?? 110}px;top:${s.btnTop || 600}px;transform:rotate(-4deg)"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6.1C4.9 9.8 9.9 4.9 16 4.9s11.1 4.9 11.1 10.9S22.1 26.3 16 26.3zm6.1-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6.4-.6c.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>${s.btn}</span>
+    <span style="position:absolute;z-index:6;left:${(s.curLeft || 760) - 40}px;top:${(s.btnTop || 600) + 30}px;width:150px;height:150px;border-radius:50%;border:6px solid rgba(255,255,255,.9);box-shadow:0 0 0 22px rgba(255,255,255,.25)"></span>
+    <span style="position:absolute;z-index:7;left:${s.curLeft || 760}px;top:${(s.btnTop || 600) + 70}px"><svg viewBox="0 0 64 64" style="position:absolute;z-index:7;width:150px;height:150px"><path d="M22 6c-3 0-5 2-5 5v26l-5-5c-2-2-6-2-8 0s-2 5 0 7l14 15c3 3 6 5 11 5h9c8 0 14-6 14-14V27c0-3-2-5-5-5s-5 2-5 5v-2c0-3-2-5-5-5s-5 2-5 5v-1c0-3-2-5-5-5-1 0-2 0-3 1V11c0-3-2-5-5-5z" fill="#fff" stroke="#04141E" stroke-width="3" stroke-linejoin="round"/></svg></span>
+    <svg viewBox="0 0 200 200" style="position:absolute;z-index:4;left:380px;top:${(s.btnTop || 600) + 165}px;width:160px;height:160px"><path d="M40 10 C 10 90, 60 150, 150 170" fill="none" stroke="currentColor" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round" opacity=".7"/><path d="M128 150 L 156 172 L 124 188" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+    <div class="wacard" style="top:${s.inTop || 980}px"><div class="hd"><i>${SYM('#04141E', '#64DBE8').replace('class="sym"', 'style="width:52px;height:52px"')}</i><div>${s.biz || 'Seu negócio'}<small>online</small></div></div><div class="bd"><span class="tip">${s.tip || 'Mensagem preenchida pelo site'}</span><div class="wain"><span>${s.msg}</span><b>➤</b></div></div></div>
+    ${s.body ? `<p class="b" style="left:70px;right:70px;top:${s.bodyTop || 1210}px">${s.body}</p>` : ''}`,
+  // mockups grandes: navegador sangrando a borda + celular por cima
+  mock: s => `<div class="t" style="left:70px;right:70px;top:${s.top || 200}px;font-size:${s.size || 88}px">${fmt(s.title)}</div>
+    ${s.body ? `<p class="b" style="left:70px;right:${s.bodyRight || 120}px;top:${s.bodyTop || 520}px">${s.body}</p>` : ''}
+    ${s.browser ? `<div class="browser" style="left:${s.bLeft ?? 260}px;top:${s.bTop || 700}px;width:${s.bW || 1000}px;height:${(s.bW || 1000) * .64}px;transform:rotate(${s.bRot ?? -5}deg)"><div class="bar"><i></i><i></i><i></i><span>${s.url}</span></div><img src="${s.browser}" alt=""></div>` : ''}
+    ${s.img || s.html ? `<div class="phone" style="left:${s.phoneLeft ?? 70}px;top:${s.phoneTop || 760}px;width:${s.phoneW || 340}px;height:${(s.phoneW || 340) * 2.05}px;transform:rotate(${s.rot ?? -7}deg);z-index:4">${s.html ? `<div style="width:100%;height:100%;border-radius:42px;overflow:hidden">${s.html}</div>` : `<img src="${s.img}" alt="">`}</div>` : ''}
+    ${s.sticker ? `<span class="sticker" style="${s.stickerLeft != null ? `left:${s.stickerLeft}px` : 'right:60px'};top:${s.stickerTop || 660}px;background:${s.bg === 'orange' ? 'var(--ink)' : 'var(--coral)'};color:${s.bg === 'orange' ? 'var(--paper)' : 'var(--ink)'};transform:rotate(${s.stickerRot ?? 5}deg)">${s.sticker}</span>` : ''}`,
   // escolha entre duas pílulas
   pills: s => `<div class="t" style="left:70px;right:70px;top:200px;font-size:70px;color:var(--mute-d)">${fmt(s.a)}</div>
     <div class="pill" style="left:620px;top:500px;transform:rotate(-18deg);filter:grayscale(1) brightness(.7);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)"><i style="background:#8A979E"></i><i style="background:#55646C"></i></div>
@@ -215,7 +323,8 @@ const T = {
     <div class="scr" style="left:360px;top:285px;width:279px;height:592px;border-radius:34px">${s.html || `<img src="${s.img}" alt="">`}</div>
     <div style="position:absolute;left:430px;top:284px;width:140px;height:22px;border-radius:0 0 16px 16px;background:#0b0b0b;z-index:2"></div>
     <div class="fade" style="background:linear-gradient(180deg,rgba(4,20,30,0) 60%,rgba(4,20,30,.85) 80%)"></div>
-    <div class="t" style="left:60px;right:60px;top:${s.top || 960}px;text-align:center;font-size:${s.size || 84}px">${fmt(s.title)}</div>`,
+    <div class="t" style="left:60px;right:60px;top:${s.top || 960}px;text-align:center;font-size:${s.size || 84}px">${fmt(s.title)}</div>
+    ${s.sticker ? `<span class="sticker" style="right:70px;top:${s.stickerTop || 760}px;background:var(--coral);color:var(--ink);transform:rotate(6deg)">${s.sticker}</span>` : ''}`,
   // foto: homem no notebook, título claro sobre azul embaixo
   photoMan: s => `<div class="photo" style="background-image:url(${UN(PH.man)})"></div>
     <div class="scr" data-quad="425,152 1048,210 998,632 410,560" style="left:0;top:0;width:1200px;height:760px;transform-origin:0 0"><img src="${s.img}" alt=""></div>
